@@ -18,14 +18,30 @@ body{
 }
 
 h1{
-    font-size: 5rem;
+    font-size: 7rem;
     font-weight: 400;
+    margin: 0;
+    margin-top: 1.2em;
+}
+
+div#tempo{
+    font-size: 5.5rem;
+    color: var(--roxo-escuro);
+    font-weight: 700;
+    margin-top: -0.4em;
 }
 
 .button-comecar{
     background-color: var(--roxo-escuro);
     color: var(--branco);
+    font-size: 1.9rem;
     border: none;
     border-radius: 0.7em;
-    padding: 1em;
+    padding: 0.5em;
+    letter-spacing: 1px;
+}
+
+img#imagem{
+    margin: -12em;
+    margin-left: 30em;
 }
